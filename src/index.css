@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Rubik", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-surface: #001317;
+  --color-on-surface: #FAFAFA;
+  --color-primary: #FECD8C;
+  --color-primary-variant: #FFB655;
+  --color-on-primary: #001317;
+  --color-secondary: #B9C089;
+  --color-on-secondary: #001317;
+  --color-gray-100: #FAFAFA;
+  --color-gray-200: #7D8688;
+  --color-gray-300: #7D8688;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
